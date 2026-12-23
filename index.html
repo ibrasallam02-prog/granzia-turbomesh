@@ -53,4 +53,17 @@ if(!/^01[0125]\d{8}$/.test(d.get('phone').trim())){alert('اكتب رقم موب
 b.disabled=true;b.textContent='جاري إرسال الطلب...';
 const p=new URLSearchParams();p.append('entry.1494387890',d.get('name'));p.append('entry.2035851567',d.get('phone'));p.append('entry.1614139219',d.get('phone2')||'');p.append('entry.1650931793',d.get('gov'));p.append('entry.1861304461',d.get('city'));p.append('entry.511876775',d.get('addr'));p.append('entry.2073152510',d.get('qty'));p.append('entry.1479238425',d.get('notes')||'');
 try{await fetch('https://docs.google.com/forms/d/e/1FAIpQLScPMaVK1eXnfN49kE5XNyyIE1YgIIQB1XvLw_MZcdttES1QgA/formResponse',{method:'POST',mode:'no-cors',body:p});e.target.style.display='none';document.getElementById('ok').style.display='block';}catch(x){b.disabled=false;b.textContent='حصلت مشكلة، دوس تاني';}};
-</script></body></html>
+</script>
+<section><h2>عارفين إحساسك… لما طفلك يتعب</h2>
+<div class="grid">
+<div class="card"><h3>🌙 الساعة 3 الفجر</h3><p>الكحة ما بتوقفش ونَفَسه تقيل. مع جرانزيا الجهاز مشحون جنب السرير وتبدئي الجلسة في ثواني من غير فيشة.</p></div>
+<div class="card"><h3>😢 بيعيّط ويرفض الماسك</h3><p>صوت الكمبروسر بيخوّفه. جرانزيا هادي جدًا وماسك الأطفال مريح على وشه.</p></div>
+<div class="card"><h3>🚗 وانتي بره البيت</h3><p>في العربية أو عند جدّته أو المصيف. في حجم الموبايل وبيشتغل بالشحن في أي مكان.</p></div>
+</div></section>
+<section><h2>اطمّن قبل ما تدفع</h2>
+<div class="grid">
+<div class="card"><h3>🔍 معاينة عند الاستلام</h3><p>عاين الجهاز وشغّله قبل ما تدفع.</p></div>
+<div class="card"><h3>🛡️ ضمان سنتين</h3><p>ضد عيوب الصناعة.</p></div>
+<div class="card"><h3>🚚 شحن مجاني</h3><p>والدفع عند الاستلام لكل المحافظات.</p></div>
+</div></section>
+</body></html>
